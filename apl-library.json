@@ -1,0 +1,20 @@
+{
+  "name": "dash",
+  "package": "dash",
+  "version": "1.0.0",
+  "title": "مكتبة dash — لوحات البيانات للغة APL",
+  "description": "لوحات البيانات. كلمات عربية للغة APL تلف حزمة dash.",
+  "entry": "dash_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dash"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dash"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dash"
+}
